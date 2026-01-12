@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6a4fce5ebb82f8429e9f0d45ffe64d9, type: 3}
+  m_Name: LevelDatabase
+  m_EditorClassIdentifier: 
+  allLevels:
+  - levelName: 1
+    levelPrefab: {fileID: 7283429049941904369, guid: c4611ebb074de2a42985180b2d4c1276, type: 3}
+    thumbnail: {fileID: 0}
+  - levelName: 2
+    levelPrefab: {fileID: 3880124848457211404, guid: fc2563e93dbfc924290bb4aaf59f32bc, type: 3}
+    thumbnail: {fileID: 0}
+  - levelName: 3
+    levelPrefab: {fileID: 943046245247440254, guid: c812f808bba9b1848b53aa959e0fda15, type: 3}
+    thumbnail: {fileID: 0}
+  - levelName: 4
+    levelPrefab: {fileID: 743665274574039382, guid: 68fb1b811012dd24d9c1bac911d7d75c, type: 3}
+    thumbnail: {fileID: 0}
+  - levelName: 5
+    levelPrefab: {fileID: 1256630833577927370, guid: c1651091412068d49a55dd346555afae, type: 3}
+    thumbnail: {fileID: 0}
+  - levelName: 6
+    levelPrefab: {fileID: 709949987701323358, guid: 518274d8cae92b64e9ad70a0426cfa50, type: 3}
+    thumbnail: {fileID: 0}
+  - levelName: 7
+    levelPrefab: {fileID: 7965359997737132939, guid: c8eb690f034c40c4786cf7a864d4a429, type: 3}
+    thumbnail: {fileID: 0}
+  - levelName: 8
+    levelPrefab: {fileID: 6892980258904618502, guid: ccfe1ef6682afe84f8678c48601003c1, type: 3}
+    thumbnail: {fileID: 0}
+  - levelName: 8
+    levelPrefab: {fileID: 7276337320523589800, guid: 315e31ab95e1f8a47858f6d15d3219b7, type: 3}
+    thumbnail: {fileID: 0}
+  - levelName: 10
+    levelPrefab: {fileID: 4172017928846199749, guid: e8d37a9813521bc46928928a5775aaea, type: 3}
+    thumbnail: {fileID: 0}
+  - levelName: 11
+    levelPrefab: {fileID: 8543776686123234171, guid: 0e65f51946b6f244498bc38dd5e24a75, type: 3}
+    thumbnail: {fileID: 0}
+  - levelName: 12
+    levelPrefab: {fileID: 2549034218593846971, guid: 78c7cfa46e2ed064fa911fe4c7d5b0bc, type: 3}
+    thumbnail: {fileID: 0}
+  - levelName: 13
+    levelPrefab: {fileID: 953844931680102239, guid: 1393ec690b4fbd146b272da94c307fa1, type: 3}
+    thumbnail: {fileID: 0}
+  - levelName: 14
+    levelPrefab: {fileID: 2607800049187393019, guid: 3080a334c3dc600428285dbe7fc5dad9, type: 3}
+    thumbnail: {fileID: 0}
+  - levelName: 15
+    levelPrefab: {fileID: 7763894683704619590, guid: b2dbbf4e9c6f5dd4e9bb0417ecc72785, type: 3}
+    thumbnail: {fileID: 0}

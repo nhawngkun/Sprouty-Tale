@@ -1,0 +1,39 @@
+You control a character in a puzzle platform game.
+
+Every step or jump counts as an action and requires thinking ahead.
+
+The main goal of each level is to find the Seed located somewhere on the map.
+
+After getting the Seed, you must go to the brown square to plant it.
+
+When the seed is successfully planted, the level will be completed and move to the next level.
+
+Walls, holes and obstacles appear a lot - you need to choose a reasonable path.
+
+Some tiles can collapse or destroy after you step on them, so pay attention to observe.
+
+Some blocks have special mechanisms such as exploding, opening gates or changing the map.
+
+The game is turn-based so you don't need to move quickly - just follow the logic.
+
+If you make a mistake or get stuck, you can restart the level and try again immediately.
+
+On PC, the controls are usually with the arrow keys or WASD.
+
+On mobile, you can swipe to move in the desired direction.
+
+Each level is designed as a small problem that needs to be solved.
+
+Don't try to go too fast - observe the terrain before moving.
+
+Some levels require you to get a Seed after activating a switch that changes the map.
+
+Some levels require you to move in the correct order to avoid locking yourself out.
+
+Enemies sometimes appear and can block your path - avoid or take advantage of them.
+
+Try turning back or changing direction if you feel like you're about to get stuck.
+
+As you progress to higher levels, new mechanics will be added to increase the difficulty and creativity.
+
+The ultimate goal of each level is still: Get the Seed → Plant the right plot → Win.
